@@ -2,3 +2,5 @@
 - entpacken
 - Inhalt von ``copy_this`` in den Hauptordner des Shop hochladen
 - config.inc.php anpassen: ``$this->blForceSessionStart = true;``
+- Modul im Admin aktivieren
+- in den Moduleinstellungen GTM Id eintragen
