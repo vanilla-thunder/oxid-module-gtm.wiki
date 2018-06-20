@@ -1,1 +1,4 @@
-Welcome to the oxid-module-bla-gtm wiki!
+- herunterladen
+- entpacken
+- Inhalt von ``copy_this`` in den Hauptordner des Shop hochladen
+- config.inc.php anpassen: ``$this->blForceSessionStart = true;``
